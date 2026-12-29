@@ -1,0 +1,166 @@
+# investigations
+
+Reference URL: https://williamsdemo.base44.app/investigations
+
+Title: Investigations | William J. Ferland Investigations · Southern California PI · CA Lic. 190206
+
+Content height: desktop 7089px, laptop 7256px, tablet 9333px, mobile 9758px
+
+## Sections (desktop, y offset and height)
+
+- header: y 0, height 142, background rgba(0, 0, 0, 0)
+- section: y 0, height 813, background rgb(14, 16, 19)
+- section: y 813, height 802.8, background rgb(14, 16, 19)
+- section: y 1615.9, height 755.3, background rgb(14, 16, 19)
+- section: y 2371.2, height 728.2, background rgb(14, 16, 19)
+- section: y 3099.4, height 755.3, background rgb(14, 16, 19)
+- section: y 3854.7, height 618.3, background rgb(27, 31, 37)
+- section: y 4472.9, height 315.3, background rgb(236, 231, 221)
+- section: y 4788.2, height 654.3, background rgb(27, 31, 37)
+- section: y 5442.4, height 647.2, background rgb(14, 16, 19)
+- section: y 6089.6, height 574.4, background rgb(14, 16, 19)
+- footer: y 6664.1, height 424.6, background rgb(14, 16, 19)
+
+## Text, in order
+
+- `p` California Private Investigator · License No. 190206
+- `p` Serving Southern California
+- `a` (401) 396-7168
+- `a` Williamjferland@gmail.com
+- `span` WILLIAM J. FERLAND
+- `span` .
+- `span` Investigations · California
+- `a` Investigations
+- `a` Who We Serve
+- `a` About
+- `a` Process
+- `a` FAQ
+- `a` (401) 396-7168
+- `a` Confidential Inquiry
+- `a` Home
+- `span` /
+- `span` Investigations
+- `p` File 01 · Investigations
+- `span` Every case. Every circumstance.
+- `span` The same uncompromising standards.
+- `p` Independent, lawful and fully documented investigations led by a former federal and state prosecutor, for attorneys, corporations and private clients across Southern California.
+- `a` Request a Confidential Consultation
+- `a` Call (401) 396-7168
+- `a` Criminal Defense
+- `a` Fraud & Theft
+- `a` Due Diligence
+- `a` Missing Persons
+- `span` File 01-A
+- `span` Criminal Defense Investigations
+- `p` Defense counsel deserves an investigator who knows how cases are built, because he has built them. We provide independent fact-finding that tests the evidence and fills the gaps.
+- `p` What we do
+- `span` Witness location and interviews
+- `span` Scene review and documentation
+- `span` Records and background research
+- `span` Timeline reconstruction
+- `span` Review of discovery and police reports
+- `p` Criminal defense attorneys and their clients.
+- `span` Who it's for ·
+- `a` Discuss This Type of Case
+- `span` →
+- `span` File 01-B
+- `span` Fraud & Theft Investigations
+- `p` Internal theft and financial fraud call for discretion and documentation that holds up. We establish what happened, who was involved and what can be proven.
+- `p` What we do
+- `span` Employee and internal theft
+- `span` Financial and insurance fraud review
+- `span` Asset and money-trail research
+- `span` Subject and witness interviews
+- `span` Findings prepared for decision-makers or counsel
+- `p` Business owners, executives, boards and attorneys.
+- `span` Who it's for ·
+- `a` Discuss This Type of Case
+- `span` →
+- `span` File 01-C
+- `span` Business Due Diligence
+- `p` Before you sign, invest or hire, know who you're dealing with. We verify backgrounds, reputations and red flags quietly.
+- `p` What we do
+- `span` Background checks on partners, executives and key hires
+- `span` Pre-acquisition and investment research
+- `span` Vendor and counterparty verification
+- `span` Litigation, lien and public-record history
+- `span` Reputation and integrity inquiries
+- `p` Corporations, investors and high-net-worth individuals.
+- `span` Who it's for ·
+- `a` Discuss This Type of Case
+- `span` →
+- `span` File 01-D
+- `span` Missing Persons
+- `p` When someone needs to be found, experience and persistence matter. We locate people using lawful, ethical methods and handle every case with care.
+- `p` What we do
+- `span` Locating family members and lost contacts
+- `span` Heir and beneficiary searches
+- `span` Locating witnesses for legal matters
+- `span` Skip tracing
+- `span` Discreet contact and reporting
+- `p` Families, attorneys and estates.
+- `span` Who it's for ·
+- `a` Discuss This Type of Case
+- `span` →
+- `p` File 02 · Approach
+- `span` Built on interviews.
+- `span` Proven in court.
+- `p` Investigator Ferland has led and overseen complex criminal investigations with a strong focus on interview strategy, conducting hundreds of interviews with witnesses and subjects. As a former state and federal prosecutor, he knows what evidence holds up before a grand jury, a trial jury and opposing counsel.
+- `p` 01
+- `p` Hundreds of witness and subject interviews
+- `p` 02
+- `p` Former state & federal prosecutor
+- `p` 03
+- `p` Leadership from Police Sergeant to Chief of a U.S. Attorney's Office Criminal Division
+- `p` File 03 · Credentials
+- `p` California Private Investigator · License No. 190206
+- `p` Qualified Manager
+- `p` Member · California Association of Licensed Investigators
+- `p` Member · International Association of Financial Crimes Investigators
+- `p` File 04 · How it works
+- `span` Three steps.
+- `span` No guesswork.
+- `span` 01
+- `h3` Confidential Intake
+- `p` You share the situation by phone or the secure form. A general summary is enough.
+- `span` 02
+- `h3` Scope & Agreement
+- `p` We define what will be investigated, how, the timeline and the cost in writing before work begins.
+- `button` View a sample retainer agreement (PDF)
+- `span` →
+- `span` 03
+- `h3` Investigation & Report
+- `p` Lawful, documented work, delivered as a clear written report you can act on.
+- `p` File 05 · How we work
+- `span` The standard every case
+- `span` is held to.
+- `span` Confidential from the first call
+- `span` Lawful, ethical methods only
+- `span` Clear scope and cost before work begins
+- `span` Findings documented in writing
+- `span` Honest answers, even when the facts aren't what you hoped
+- `span` No guaranteed outcomes: we find and report the facts
+- `span` Discuss your matter
+- `span` confidentially.
+- `p` Reviewed personally by William J. Ferland. Serving most of Southern California.
+- `a` Start a Confidential Inquiry
+- `a` Call (401) 396-7168
+- `p` CA PI License No. 190206 · Submitting an inquiry does not create a client relationship.
+- `p` WILLIAM J. FERLAND
+- `span` .
+- `p` Investigations · California
+- `p` Private investigations for attorneys, corporations and private clients across Southern California.
+- `p` Investigations
+- `a` Criminal Defense Investigations
+- `a` Fraud & Theft Investigations
+- `a` Business Due Diligence
+- `a` Missing Persons
+- `p` Contact
+- `a` (401) 396-7168
+- `a` Williamjferland@gmail.com
+- `li` By appointment
+- `p` California Private Investigator · License No. 190206 · Qualified Manager
+- `p` Member, CALI · Member, IAFCI
+- `p` © William J. Ferland Investigations
+- `a` Privacy Policy
+- `p` This website is for general information and is not legal advice.

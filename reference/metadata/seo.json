@@ -1,0 +1,38 @@
+{
+  "/": {
+    "title": "Private Investigator Southern California | William J. Ferland Investigations",
+    "description": "California licensed private investigator serving Southern California. Criminal defense investigator in Los Angeles, fraud investigation in Orange County, business due diligence and missing person investigations. Former prosecutor private investigator.",
+    "keywords": "private investigator Southern California, California licensed private investigator, criminal defense investigator Los Angeles, fraud investigation Orange County, business due diligence investigator California, missing person investigator Southern California, former prosecutor private investigator",
+    "canonical": null,
+    "openGraph": null,
+    "twitter": null,
+    "jsonLd": null
+  },
+  "/about": {
+    "title": "About William J. Ferland | California Licensed Private Investigator",
+    "description": "William J. Ferland, California licensed private investigator and former federal and state prosecutor, serving Southern California.",
+    "keywords": null,
+    "canonical": null,
+    "openGraph": null,
+    "twitter": null,
+    "jsonLd": null
+  },
+  "/investigations": {
+    "title": "Investigations | William J. Ferland Investigations · Southern California PI · CA Lic. 190206",
+    "description": "California licensed private investigator serving Southern California: criminal defense investigations, fraud and theft, business due diligence and missing persons. Former federal and state prosecutor.",
+    "keywords": null,
+    "canonical": null,
+    "openGraph": null,
+    "twitter": null,
+    "jsonLd": null
+  },
+  "(any unknown URL)": {
+    "title": "Private Investigator Southern California | William J. Ferland Investigations",
+    "description": "California licensed private investigator serving Southern California. Criminal defense, fraud and theft, business due diligence and missing person investigations for attorneys, corporations and private clients.",
+    "keywords": null,
+    "canonical": null,
+    "openGraph": null,
+    "twitter": null,
+    "jsonLd": null
+  }
+}

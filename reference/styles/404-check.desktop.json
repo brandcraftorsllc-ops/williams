@@ -1,0 +1,50 @@
+[
+ {
+  "text": "404",
+  "tag": "p",
+  "x": 665.2,
+  "y": 96,
+  "w": 109.6,
+  "h": 60,
+  "font": "normal 600 60px/60px Instrument Sans ls-1.5px none",
+  "color": "rgb(236, 231, 221)",
+  "bg": "rgba(0, 0, 0, 0)",
+  "border": "0px rgb(229, 229, 229) r0px"
+ },
+ {
+  "text": "The page you are looking for does not exist.",
+  "tag": "p",
+  "x": 562.2,
+  "y": 172,
+  "w": 315.6,
+  "h": 24,
+  "font": "normal 400 16px/24px Instrument Sans lsnormal none",
+  "color": "rgb(115, 115, 115)",
+  "bg": "rgba(0, 0, 0, 0)",
+  "border": "0px rgb(229, 229, 229) r0px"
+ },
+ {
+  "text": "Go back",
+  "tag": "button",
+  "x": 624.3,
+  "y": 212,
+  "w": 87.2,
+  "h": 36,
+  "font": "normal 500 14px/20px Instrument Sans lsnormal none",
+  "color": "rgb(236, 231, 221)",
+  "bg": "rgba(0, 0, 0, 0)",
+  "border": "1px rgb(229, 229, 229) r6px"
+ },
+ {
+  "text": "Start over",
+  "tag": "a",
+  "x": 719.5,
+  "y": 212,
+  "w": 96.2,
+  "h": 36,
+  "font": "normal 500 14px/20px Instrument Sans lsnormal none",
+  "color": "rgb(250, 250, 250)",
+  "bg": "rgb(23, 23, 23)",
+  "border": "0px rgb(229, 229, 229) r6px"
+ }
+]

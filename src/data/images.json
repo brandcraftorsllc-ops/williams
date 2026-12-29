@@ -1,0 +1,130 @@
+{
+  "case-binders": {
+    "width": 864,
+    "height": 1152,
+    "widths": [
+      480,
+      800,
+      864
+    ]
+  },
+  "city-boardroom": {
+    "width": 1536,
+    "height": 1024,
+    "widths": [
+      480,
+      800,
+      1120,
+      1536
+    ]
+  },
+  "coast-dusk": {
+    "width": 1536,
+    "height": 1024,
+    "widths": [
+      480,
+      800,
+      1120,
+      1536
+    ]
+  },
+  "courthouse-columns": {
+    "width": 1376,
+    "height": 768,
+    "widths": [
+      480,
+      800,
+      1120,
+      1376
+    ]
+  },
+  "criminal-defense": {
+    "width": 1264,
+    "height": 848,
+    "widths": [
+      480,
+      800,
+      1120,
+      1264
+    ]
+  },
+  "desk-lamp-binders": {
+    "width": 1376,
+    "height": 768,
+    "widths": [
+      480,
+      800,
+      1120,
+      1376
+    ]
+  },
+  "due-diligence": {
+    "width": 1264,
+    "height": 848,
+    "widths": [
+      480,
+      800,
+      1120,
+      1264
+    ]
+  },
+  "fraud-desk": {
+    "width": 1536,
+    "height": 1024,
+    "widths": [
+      480,
+      800,
+      1120,
+      1536
+    ]
+  },
+  "fraud-theft": {
+    "width": 1264,
+    "height": 848,
+    "widths": [
+      480,
+      800,
+      1120,
+      1264
+    ]
+  },
+  "investigator-portrait": {
+    "width": 864,
+    "height": 1152,
+    "widths": [
+      480,
+      800,
+      864
+    ]
+  },
+  "missing-persons": {
+    "width": 1264,
+    "height": 848,
+    "widths": [
+      480,
+      800,
+      1120,
+      1264
+    ]
+  },
+  "rain-street": {
+    "width": 1280,
+    "height": 720,
+    "widths": [
+      480,
+      800,
+      1120,
+      1280
+    ]
+  },
+  "skyline-blue-hour": {
+    "width": 1376,
+    "height": 768,
+    "widths": [
+      480,
+      800,
+      1120,
+      1376
+    ]
+  }
+}

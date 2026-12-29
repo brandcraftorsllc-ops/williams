@@ -1,0 +1,9 @@
+@import './base.css';
+@import './components.css';
+@import './header.css';
+@import './footer.css';
+@import './home.css';
+@import './shared-sections.css';
+@import './inner-pages.css';
+@import './contact.css';
+@import './motion.css';

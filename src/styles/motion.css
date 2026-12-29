@@ -1,0 +1,24 @@
+/* Scroll reveal */
+.reveal { opacity: 0; transform: translateY(24px); transition: all 0.7s var(--ease-out); }
+.reveal.is-visible { opacity: 1; transform: none; }
+
+/* Redaction bar over headings */
+.redact { position: relative; display: inline-block; overflow: hidden; padding-bottom: 0.14em; }
+.redact__cover { position: absolute; inset: 0; pointer-events: none; transform-origin: right; transition: transform 0.7s var(--ease-out); }
+.redact__cover--ink { background: rgb(var(--ink)); }
+.redact__cover--graphite { background: rgb(var(--graphite)); }
+.redact__cover--bone { background: rgb(var(--bone)); }
+.redact__cover.is-lifted { transform: scaleX(0); }
+
+/* Same motion for heroes, run by CSS on page load */
+.reveal-on-load { animation: rise 0.7s var(--ease-out) backwards; }
+.redact__cover--on-load { transform: scaleX(0); animation: lift 0.7s var(--ease-out) backwards; }
+@keyframes rise { from { opacity: 0; transform: translateY(24px); } }
+@keyframes lift { from { transform: scaleX(1); } }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, ::before, ::after { transition-duration: 0.01ms !important; transition-delay: 0s !important; animation-duration: 0.01ms !important; animation-delay: 0s !important; }
+  .redact__cover { display: none; }
+  .reveal { opacity: 1; transform: none; }
+}

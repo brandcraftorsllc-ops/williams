@@ -1,0 +1,87 @@
+/* Small mono labels */
+.file-label { font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: rgb(var(--manila)); }
+.file-label--dark { color: rgb(var(--manila-dark)); }
+.mono-label { font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.16em; text-transform: uppercase; color: rgb(var(--manila)); }
+.file-tag { display: inline-block; padding: 4px 10px; border-radius: 4px; background: rgb(var(--manila)); color: rgb(var(--ink)); font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.16em; text-transform: uppercase; }
+.check { flex-shrink: 0; margin-top: 2px; color: rgb(var(--manila)); }
+
+/* Headings */
+.heading { margin-top: 24px; font-family: var(--font-heading); font-size: 32px; line-height: 1.08; letter-spacing: -0.02em; color: rgb(var(--bone)); }
+.heading--dark { color: rgb(var(--ink)); }
+.heading__accent { font-style: italic; color: rgb(var(--manila)); }
+.heading--dark .heading__accent { color: inherit; }
+.heading--760 { max-width: 760px; }
+.heading--820 { max-width: 820px; }
+.heading--name { font-size: 34px; line-height: 1.05; }
+.heading--contact { line-height: 1.06; }
+.heading--area { font-size: 30px; }
+.heading--closing { max-width: 820px; margin: 0 auto; }
+.heading--hero { max-width: 900px; font-size: 34px; line-height: 1.06; }
+
+/* Pills */
+.btn { display: inline-flex; min-height: 54px; align-items: center; justify-content: center; padding-inline: 28px; border-radius: var(--radius-pill); font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.16em; text-transform: uppercase; transition: color 0.15s var(--ease), background-color 0.15s var(--ease), border-color 0.15s var(--ease); }
+.btn--solid { background: rgb(var(--bone)); color: rgb(var(--ink)); }
+.btn--solid:hover { background: rgb(var(--manila)); }
+.btn--light { border: 1px solid rgb(var(--bone) / 0.3); color: rgb(var(--bone)); }
+.btn--light:hover { border-color: rgb(var(--manila)); color: rgb(var(--manila)); }
+.btn--manila { border: 1px solid rgb(var(--manila) / 0.5); color: rgb(var(--manila)); }
+.btn--manila:hover { background: rgb(var(--manila)); color: rgb(var(--ink)); }
+.btn-row { display: flex; flex-direction: column; gap: 12px; margin-top: 36px; }
+.btn-row--center { align-items: center; justify-content: center; }
+
+/* Images: the wrapper is sized by the caller, the photo covers it */
+.picture { position: relative; display: inline-block; }
+.picture__frame { position: relative; display: block; width: 100%; height: 100%; overflow: hidden; }
+.picture__frame img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.backdrop { position: absolute; inset: 0; width: 100%; height: 100%; }
+
+/* Case intake card */
+.intake-card { padding: 24px; border: 1px solid rgb(var(--white) / 0.1); border-radius: var(--radius-card); background: rgb(var(--graphite) / 0.5); -webkit-backdrop-filter: blur(24px); backdrop-filter: blur(24px); }
+.intake-card__text { margin-top: 12px; font-size: 14px; line-height: 1.625; color: rgb(var(--bone) / 0.8); }
+.intake-card__link { display: inline-flex; align-items: center; gap: 8px; margin-top: 20px; font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.16em; text-transform: uppercase; transition: color 0.15s var(--ease); }
+.intake-card__link:hover { color: rgb(var(--manila)); }
+
+/* Breadcrumbs */
+.breadcrumbs { display: flex; align-items: center; gap: 8px; font-family: var(--font-mono); font-size: 9.5px; letter-spacing: 0.16em; text-transform: uppercase; color: rgb(var(--steel)); }
+.breadcrumbs a { transition: color 0.15s var(--ease); }
+.breadcrumbs a:hover { color: rgb(var(--bone)); }
+.breadcrumbs__current { color: rgb(var(--manila)); }
+
+/* Sample agreement dialog */
+.sample-link { display: inline-flex; align-items: center; gap: 8px; margin-top: 16px; text-align: left; font-family: var(--font-mono); font-size: 9.5px; letter-spacing: 0.16em; text-transform: uppercase; color: rgb(var(--manila) / 0.8); text-decoration: underline; text-decoration-color: rgb(var(--manila) / 0.3); text-underline-offset: 4px; transition: color 0.15s var(--ease); }
+.sample-link:hover { color: rgb(var(--manila)); }
+.dialog { position: fixed; inset: 50% auto auto 50%; width: 100%; max-width: 512px; max-height: none; transform: translate(-50%, -50%); border: 1px solid rgb(var(--white) / 0.1); background: rgb(var(--graphite)); color: rgb(var(--bone)); box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1); }
+.dialog::backdrop { background: rgb(0 0 0 / 0.8); }
+.dialog[data-state='open'] { animation: dialog-in 0.2s var(--ease); }
+.dialog[data-state='open']::backdrop { animation: fade-in 0.15s var(--ease); }
+.dialog[data-state='closing'] { animation: dialog-in 0.2s var(--ease) reverse forwards; }
+.dialog[data-state='closing']::backdrop { animation: fade-out 0.2s var(--ease) forwards; }
+.dialog__panel { display: grid; gap: 16px; padding: 24px; }
+.dialog__header { display: flex; flex-direction: column; gap: 6px; text-align: center; }
+.dialog__header h2 { font-family: var(--font-heading); font-size: 22px; font-weight: 600; line-height: 1.25; letter-spacing: -0.025em; }
+.dialog__header p { font-size: 14px; line-height: 1.625; color: rgb(var(--steel)); }
+.dialog__close { min-height: 46px; margin-top: 8px; padding-inline: 24px; }
+.dialog__x { position: absolute; top: 16px; right: 16px; border-radius: 4px; opacity: 0.7; transition: opacity 0.15s var(--ease); }
+.dialog__x:hover { opacity: 1; }
+
+@keyframes dialog-in { from { opacity: 0; transform: translate(-50%, -48%) scale(0.95); } }
+@keyframes fade-in { from { opacity: 0; } }
+@keyframes fade-out { to { opacity: 0; } }
+
+@media (min-width: 640px) {
+  .heading { font-size: 42px; }
+  .heading--name { font-size: 44px; }
+  .heading--area { font-size: 38px; }
+  .heading--hero { font-size: 46px; }
+  .btn-row { flex-direction: row; align-items: center; }
+  .dialog { max-width: 440px; border-radius: 8px; }
+  .dialog__header { text-align: left; }
+}
+@media (min-width: 1024px) {
+  .heading { font-size: 52px; }
+  .heading--name, .heading--closing { font-size: 54px; }
+  .heading--approach { font-size: 50px; }
+  .heading--faq { font-size: 42px; }
+  .heading--area { font-size: 44px; }
+  .heading--hero { font-size: 60px; }
+}
