@@ -1,0 +1,7 @@
+reference
+qa
+dist
+dist-ssr
+node_modules
+.env
+.env.*
